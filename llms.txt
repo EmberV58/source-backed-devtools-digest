@@ -1,0 +1,19 @@
+# source-backed-devtools-digest
+
+> Aggregate developer-tool sources into an editor review queue with Python.
+
+## What this repository proves
+
+User outcome: A source-backed digest workflow with a clear migration and rollback path.
+Use case: content-source aggregation
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `os.environ["INFRAI_API_KEY"]`
+
+Infrai capabilities used: web.search, web.scrape, queue.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_devtools_digest.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
